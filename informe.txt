@@ -1,0 +1,25 @@
+Informe de ventas
+=================
+Período analizado: 2025-01 a 2025-04
+Ingresos totales: 14104.90 €
+Producto más vendido (unidades): Alfombrilla XL (total 76 uds)
+Producto con mayores ingresos: Monitor 24" (total 4259.73 €)
+
+Ventas por mes (€):
+mes
+2025-01    6784.01
+2025-02    3755.11
+2025-03    2044.09
+2025-04    1521.69
+Freq: M
+
+Top 5 productos por ingresos:
+                    cantidad ingreso
+producto                            
+Monitor 24"               27 4259.73
+Teclado Mecánico          40 3151.00
+Auriculares Gaming        47 2290.30
+Webcam HD                 43 1667.57
+Ratón Inalámbrico         69 1637.10
+
+Gráficas generadas: ventas_por_mes.png, top5_productos.png

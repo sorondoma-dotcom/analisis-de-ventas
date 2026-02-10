@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<title>Informe de Ventas</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-900">
+<div class="relative isolate overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 py-12">
+<div class="absolute inset-0">
+<div class="absolute -top-32 right-0 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl"></div>
+<div class="absolute bottom-0 left-0 h-80 w-80 rounded-full bg-emerald-400/10 blur-3xl"></div>
+</div>
+<div class="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+<header class="mb-10 text-white">
+<p class="text-sm uppercase tracking-[0.4em] text-cyan-200/80">Resumen ejecutivo</p>
+<h1 class="mt-3 text-4xl font-semibold">Informe de Ventas</h1>
+<p class="mt-2 text-slate-200">Período analizado: <span class="font-semibold">${periodo_inicio}</span> a <span class="font-semibold">${periodo_fin}</span></p>
+</header>
+<div class="grid gap-6 md:grid-cols-3">
+<div class="rounded-2xl bg-white/90 p-5 shadow-xl ring-1 ring-white/40">
+<p class="text-xs uppercase tracking-widest text-slate-500">Ingresos totales</p>
+<p class="mt-2 text-3xl font-semibold text-slate-900">${total_ingresos}</p>
+</div>
+<div class="rounded-2xl bg-white/90 p-5 shadow-xl ring-1 ring-white/40">
+<p class="text-xs uppercase tracking-widest text-slate-500">Producto más vendido</p>
+<p class="mt-2 text-3xl font-semibold text-slate-900">${mas_vendido}</p>
+<p class="text-sm text-slate-500">${mas_vendido_unidades} unidades</p>
+</div>
+<div class="rounded-2xl bg-white/90 p-5 shadow-xl ring-1 ring-white/40">
+<p class="text-xs uppercase tracking-widest text-slate-500">Top por ingresos</p>
+<p class="mt-2 text-3xl font-semibold text-slate-900">${mayor_ingreso}</p>
+<p class="text-sm text-slate-500">${mayor_ingreso_ingresos}</p>
+</div>
+</div>
+<section class="mt-10 rounded-3xl bg-white/90 p-6 shadow-2xl ring-1 ring-white/40">
+<h2 class="text-xl font-semibold text-slate-900">Lecturas clave</h2>
+<div class="mt-4 grid gap-4 md:grid-cols-3">
+<div class="rounded-2xl border border-slate-100/80 bg-slate-50/80 p-4">
+<p class="text-sm text-slate-500">Flujo mensual</p>
+<p class="mt-1 text-lg font-semibold text-slate-900">${total_ingresos}</p>
+<p class="text-xs text-slate-500">Ingresos acumulados en el período</p>
+</div>
+<div class="rounded-2xl border border-slate-100/80 bg-slate-50/80 p-4">
+<p class="text-sm text-slate-500">Volumen</p>
+<p class="mt-1 text-lg font-semibold text-slate-900">${mas_vendido_unidades} uds</p>
+<p class="text-xs text-slate-500">${mas_vendido} lidera en unidades vendidas</p>
+</div>
+<div class="rounded-2xl border border-slate-100/80 bg-slate-50/80 p-4">
+<p class="text-sm text-slate-500">Facturación premium</p>
+<p class="mt-1 text-lg font-semibold text-slate-900">${mayor_ingreso_ingresos}</p>
+<p class="text-xs text-slate-500">${mayor_ingreso} domina en ingresos</p>
+</div>
+</div>
+</section>
+<section class="mt-10 grid gap-6 lg:grid-cols-2">
+<div class="rounded-3xl bg-white/90 p-6 shadow-2xl ring-1 ring-white/40">
+<div class="flex items-center justify-between">
+<h2 class="text-xl font-semibold text-slate-900">Ventas por mes</h2>
+<span class="text-xs uppercase tracking-widest text-slate-400">Ingresos (€)</span>
+</div>
+<div class="mt-4">
+${tabla_mensual}
+</div>
+</div>
+<div class="rounded-3xl bg-white/90 p-6 shadow-2xl ring-1 ring-white/40">
+<h2 class="text-xl font-semibold text-slate-900">Visualización mensual</h2>
+<img class="mt-4 rounded-2xl border border-slate-100 shadow-lg" src="${grafico_mes_src}" alt="Barras de ventas por mes" />
+</div>
+</section>
+<section class="mt-10 grid gap-6 lg:grid-cols-2">
+<div class="rounded-3xl bg-white/90 p-6 shadow-2xl ring-1 ring-white/40">
+<div class="flex items-center justify-between">
+<h2 class="text-xl font-semibold text-slate-900">Top 5 productos</h2>
+<span class="text-xs uppercase tracking-widest text-slate-400">Unidades / €</span>
+</div>
+<div class="mt-4">
+${top5_tabla}
+</div>
+</div>
+<div class="rounded-3xl bg-white/90 p-6 shadow-2xl ring-1 ring-white/40">
+<h2 class="text-xl font-semibold text-slate-900">Distribución ingresos</h2>
+<img class="mt-4 rounded-2xl border border-slate-100 shadow-lg" src="${grafico_top5_src}" alt="Top 5 productos por ingresos" />
+</div>
+</section>
+</div>
+</div>
+</body>
+</html>

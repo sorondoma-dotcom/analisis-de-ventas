@@ -1,0 +1,108 @@
+:root {
+	--bg-start: #0f2027;
+	--bg-mid: #203a43;
+	--bg-end: #2c5364;
+	--card-bg: rgba(255, 255, 255, 0.95);
+	--accent: #ffb347;
+	--accent-strong: #ffcc33;
+}
+body {
+	margin: 0;
+	font-family: 'Poppins', 'Segoe UI', sans-serif;
+	background: linear-gradient(135deg, var(--bg-start), var(--bg-mid), var(--bg-end));
+	color: #12263a;
+}
+.wrapper {
+	max-width: 960px;
+	margin: 0 auto;
+	padding: 2.5rem;
+}
+.hero {
+	background: var(--card-bg);
+	border-radius: 18px;
+	padding: 2rem;
+	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+	margin-bottom: 2rem;
+}
+.hero h1 {
+	margin-top: 0;
+	font-size: 2.2rem;
+	color: #0b3c5d;
+}
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 1rem;
+	margin-bottom: 2rem;
+}
+.card {
+	background: var(--card-bg);
+	border-radius: 16px;
+	padding: 1.4rem;
+	box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+	border-top: 4px solid var(--accent);
+}
+.card h3 {
+	margin: 0 0 0.3rem;
+	font-size: 1rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: #5c6b7a;
+}
+.card p {
+	margin: 0;
+	font-size: 1.6rem;
+	color: #0b3c5d;
+	font-weight: 600;
+}
+section {
+	background: var(--card-bg);
+	border-radius: 18px;
+	padding: 1.5rem;
+	box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+	margin-bottom: 2rem;
+}
+section h2 {
+	margin-top: 0;
+	color: #0b3c5d;
+}
+.tabla {
+	border-collapse: collapse;
+	width: 100%;
+	background: #fff;
+	border-radius: 12px;
+	overflow: hidden;
+}
+.tabla th, .tabla td {
+	padding: 0.75rem;
+	border-bottom: 1px solid #eef2f7;
+	text-align: center;
+}
+.tabla thead th {
+	background: #0b3c5d;
+	color: #fff;
+}
+.tabla tbody tr:nth-child(even) {
+	background: #f5f8fc;
+}
+.charts img {
+	width: 100%;
+	border-radius: 12px;
+	border: 1px solid #e0e6ed;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+	margin-top: 1rem;
+}
+.insights {
+	list-style: none;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 1rem;
+}
+.insights li {
+	background: rgba(255, 255, 255, 0.8);
+	border-radius: 16px;
+	padding: 1rem;
+	border-left: 5px solid var(--accent-strong);
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
